@@ -1,0 +1,7 @@
+﻿texto,real,predicha,confianza
+¿Cómo se llaman las capas del océano?,zonas_oceanicas,caracteristicas_oceano,0.2892260802384751
+¿Qué profundidad tiene la franja iluminada?,zonas_oceanicas,bioluminiscencia,0.21240332876616883
+¿A qué se debe que el agua se retire de la costa?,mareas,corrientes_marinas,0.16349322799925367
+¿Por qué existen flujos de agua en el mar?,corrientes_marinas,caracteristicas_oceano,0.4232959051398535
+¿Qué significa surgencia oceánica?,corrientes_marinas,zonas_oceanicas,0.35011402475141573
+¿Qué pasa si el océano recibe demasiados nutrientes?,contaminacion_marina,corrientes_marinas,0.33090669317267607

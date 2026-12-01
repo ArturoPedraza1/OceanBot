@@ -1,0 +1,12 @@
+OCEANBOT — RESPUESTAS DETALLADAS (INTEGRANTE 1)
+
+respuestas_detalladas.json organiza 10 intenciones y subtemas.
+Cada intención contiene variantes_generales (tres respuestas de respaldo) y subtemas con palabras_clave y respuesta específica.
+
+IMPORTANTE PARA EL INTEGRANTE 3:
+El clasificador de 10 intenciones NO distingue automáticamente los subtemas.
+Después de predecir la intención, el gestor de diálogo debe seleccionar un subtema por coincidencias de palabras clave u otra lógica explícita, priorizando expresiones específicas. No elegir al azar entre las tres respuestas generales para cualquier pregunta.
+Guardar último tema y subtema para resolver preguntas de seguimiento (por ejemplo: ¿y allí qué animales viven?). Si no hay suficiente información, pedir aclaración.
+Las palabras clave son propuestas iniciales, no un algoritmo listo para producción. Revisar coincidencias y acentos; evitar seleccionar subtemas por palabras ambiguas.
+
+El dataset de prueba se reserva para evaluación final; no usarlo para ajustar modelos o reglas.

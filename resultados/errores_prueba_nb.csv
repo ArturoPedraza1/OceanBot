@@ -1,0 +1,10 @@
+﻿texto,real,predicha,confianza
+¿Cómo se llaman las capas del océano?,zonas_oceanicas,caracteristicas_oceano,0.3656489523180138
+¿Qué profundidad tiene la franja iluminada?,zonas_oceanicas,caracteristicas_oceano,0.41718846172780893
+¿Qué clases de seres vivos componen la fauna oceánica?,animales_marinos,zonas_oceanicas,0.2621113654335748
+¿A qué se debe que el agua se retire de la costa?,mareas,caracteristicas_oceano,0.24728154533818358
+¿Por qué existen flujos de agua en el mar?,corrientes_marinas,caracteristicas_oceano,0.6686006803403917
+¿Qué significa surgencia oceánica?,corrientes_marinas,zonas_oceanicas,0.6253809479493012
+¿Qué provoca el brillo nocturno del plancton?,bioluminiscencia,corrientes_marinas,0.18882238800244908
+¿Por qué hay peces que encienden luces en su cuerpo?,bioluminiscencia,adaptaciones_marinas,0.4192575350255732
+¿Qué pasa si el océano recibe demasiados nutrientes?,contaminacion_marina,corrientes_marinas,0.3545600380438081

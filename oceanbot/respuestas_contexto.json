@@ -1,0 +1,18 @@
+{
+  "_nota": "Respuestas tomadas de diseno_conversacional.md (Casos A, B, C y E). Se usan cuando hay una frase esperada que respuestas_detalladas.json no contiene textualmente; por eso tienen prioridad sobre el subtema. Revisar el contenido cientifico con el equipo antes de la entrega final. Las claves estan normalizadas (sin tildes ni articulos).",
+  "zona abisal": {
+    "animales": "En la zona abisal viven algunos peces especializados, crustáceos y pepinos de mar.",
+    "supervivencia": "Muchos aprovechan materia orgánica que desciende desde aguas superiores o se alimentan de otros organismos; algunos producen luz mediante bioluminiscencia."
+  },
+  "microplasticos": {
+    "definicion": "Son partículas de plástico de menos de cinco milímetros.",
+    "efectos": "Los peces pueden ingerirlos; sus efectos dependen de la exposición y las características de las partículas.",
+    "reduccion": "Reducir plásticos innecesarios y gestionar adecuadamente los residuos ayuda a evitar su llegada al mar."
+  },
+  "arrecifes de coral": {
+    "animales": "En los arrecifes viven peces, crustáceos, moluscos y otros organismos."
+  },
+  "oceano pacifico": {
+    "extension": "El Pacífico es el océano más extenso del planeta."
+  }
+}

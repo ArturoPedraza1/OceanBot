@@ -1,0 +1,52 @@
+{
+  "caracteristicas_oceano": [
+    "El océano cubre cerca del 71 % de la superficie terrestre y contiene agua salada.",
+    "La salinidad media del océano es aproximadamente 35 gramos de sales por kilogramo de agua, aunque varía según la región.",
+    "Los océanos regulan el clima y albergan una enorme diversidad de vida."
+  ],
+  "zonas_oceanicas": [
+    "La zona epipelágica recibe luz solar y se extiende aproximadamente hasta 200 metros de profundidad.",
+    "La zona abisal suele situarse entre 4 000 y 6 000 metros, con oscuridad y gran presión.",
+    "La zona hadal corresponde principalmente a las fosas oceánicas más profundas."
+  ],
+  "animales_marinos": [
+    "Los océanos albergan peces, moluscos, crustáceos, mamíferos y muchos otros grupos de animales.",
+    "Los delfines y las ballenas son mamíferos: respiran aire mediante pulmones.",
+    "Los pulpos son moluscos conocidos por su capacidad de camuflaje y aprendizaje."
+  ],
+  "ecosistemas_marinos": [
+    "Los arrecifes de coral ofrecen refugio y alimento a numerosas especies.",
+    "Los manglares son ecosistemas costeros que protegen las costas y sirven de criadero para animales.",
+    "Las praderas marinas ayudan a almacenar carbono y proporcionan hábitat a muchas especies."
+  ],
+  "mareas": [
+    "Las mareas son variaciones periódicas del nivel del mar causadas principalmente por la gravedad de la Luna y el Sol.",
+    "La marea alta es el momento en que el nivel del agua alcanza un máximo local.",
+    "Las mareas vivas suelen presentar mayor diferencia entre pleamar y bajamar."
+  ],
+  "corrientes_marinas": [
+    "Las corrientes transportan agua y calor entre distintas regiones del océano.",
+    "Los vientos impulsan muchas corrientes superficiales, mientras que las diferencias de densidad influyen en las profundas.",
+    "Las surgencias elevan aguas frías ricas en nutrientes hacia la superficie."
+  ],
+  "bioluminiscencia": [
+    "La bioluminiscencia es la producción de luz mediante reacciones químicas en organismos vivos.",
+    "Algunos animales marinos utilizan la bioluminiscencia para atraer presas o comunicarse.",
+    "En ciertos organismos, emitir luz puede servir para camuflarse o defenderse."
+  ],
+  "adaptaciones_marinas": [
+    "Los organismos marinos presentan adaptaciones para sobrevivir a la presión, temperatura y disponibilidad de luz.",
+    "Algunos peces de aguas profundas tienen cuerpos adaptados a presiones muy elevadas.",
+    "El camuflaje permite a especies como los pulpos ocultarse de depredadores y presas."
+  ],
+  "contaminacion_marina": [
+    "Los plásticos pueden fragmentarse en microplásticos y afectar a organismos marinos.",
+    "Los derrames de petróleo dañan hábitats y pueden perjudicar aves, peces y mamíferos.",
+    "El exceso de nutrientes que llega al mar puede favorecer floraciones de algas y reducir el oxígeno."
+  ],
+  "conservacion_marina": [
+    "Las áreas marinas protegidas ayudan a conservar hábitats y especies cuando se gestionan adecuadamente.",
+    "Reducir los residuos plásticos y evitar que lleguen a ríos y costas ayuda a proteger el océano.",
+    "La pesca sostenible busca conservar poblaciones de peces y reducir daños a los ecosistemas."
+  ]
+}

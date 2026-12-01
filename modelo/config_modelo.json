@@ -1,0 +1,70 @@
+{
+  "modelo": "Regresión logística",
+  "representacion": "caracteres (2-5 gramas)",
+  "hiperparametros": {
+    "clf__C": 10
+  },
+  "clases": [
+    "adaptaciones_marinas",
+    "animales_marinos",
+    "bioluminiscencia",
+    "caracteristicas_oceano",
+    "conservacion_marina",
+    "contaminacion_marina",
+    "corrientes_marinas",
+    "ecosistemas_marinos",
+    "mareas",
+    "zonas_oceanicas"
+  ],
+  "umbral_confianza": 0.31,
+  "umbral_margen": 0.189,
+  "calibracion": {
+    "umbral_confianza": 0.31,
+    "dominio_aceptado_oof": 0.715,
+    "fuera_dominio_rechazado": 0.9333333333333333,
+    "balanced_acc_umbral": 0.8241666666666667,
+    "accuracy_oof_sobre_umbral": 0.8391608391608392,
+    "umbral_margen": 0.189,
+    "n_validacion_fuera_dominio": 30
+  },
+  "cv_resumen": [
+    {
+      "modelo": "Naive Bayes (Multinomial)",
+      "representacion": "palabras + caracteres",
+      "hiperparametro": "{'clf__alpha': 0.5}",
+      "cv_f1_macro_media": 0.6485925555925556,
+      "cv_f1_macro_desv": 0.047886008028968155
+    },
+    {
+      "modelo": "Regresión logística",
+      "representacion": "caracteres (2-5 gramas)",
+      "hiperparametro": "{'clf__C': 10}",
+      "cv_f1_macro_media": 0.6845912605912604,
+      "cv_f1_macro_desv": 0.058006696665158425
+    }
+  ],
+  "metricas_prueba": {
+    "Naive Bayes (Multinomial)": {
+      "accuracy": 0.82,
+      "precision_macro": 0.8588888888888888,
+      "recall_macro": 0.8200000000000001,
+      "f1_macro": 0.8240043290043291
+    },
+    "Regresión logística": {
+      "accuracy": 0.88,
+      "precision_macro": 0.8897619047619048,
+      "recall_macro": 0.8800000000000001,
+      "f1_macro": 0.8786868686868686
+    }
+  },
+  "entrenado_con": {
+    "archivo": "entrenamiento.csv",
+    "n": 200
+  },
+  "versiones": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  }
+}

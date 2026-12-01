@@ -1,0 +1,31 @@
+﻿modelo,representacion,hiperparametro,f1_macro_media,f1_macro_desv
+Naive Bayes (Multinomial),palabras + caracteres,{'clf__alpha': 0.5},0.6485925555925556,0.047886008028968155
+Naive Bayes (Multinomial),caracteres (2-5 gramas),{'clf__alpha': 0.1},0.6473708513708513,0.06270284553956022
+Naive Bayes (Multinomial),palabras + caracteres,{'clf__alpha': 1.0},0.6436116846116845,0.04734077166991619
+Naive Bayes (Multinomial),caracteres (2-5 gramas),{'clf__alpha': 0.3},0.6424206164206164,0.06204649445609963
+Naive Bayes (Multinomial),palabras + caracteres,{'clf__alpha': 0.3},0.6423853923853924,0.051149982475101184
+Naive Bayes (Multinomial),caracteres (2-5 gramas),{'clf__alpha': 0.05},0.6408749398749397,0.06678429720380552
+Naive Bayes (Multinomial),caracteres (2-5 gramas),{'clf__alpha': 0.5},0.63385014985015,0.050572011836496275
+Naive Bayes (Multinomial),caracteres (2-5 gramas),{'clf__alpha': 1.0},0.6311775631775631,0.04996036110585812
+Naive Bayes (Multinomial),palabras + caracteres,{'clf__alpha': 0.1},0.6258886298886298,0.05386853943807419
+Naive Bayes (Multinomial),palabras + caracteres,{'clf__alpha': 0.05},0.6123552003552003,0.06270356738617326
+Naive Bayes (Multinomial),palabras (1-2 gramas),{'clf__alpha': 1.0},0.5582469752469752,0.04719413166554499
+Naive Bayes (Multinomial),palabras (1-2 gramas),{'clf__alpha': 0.5},0.5275362415362415,0.04693186235481048
+Naive Bayes (Multinomial),palabras (1-2 gramas),{'clf__alpha': 0.3},0.5095290635290635,0.054244178447114856
+Naive Bayes (Multinomial),palabras (1-2 gramas),{'clf__alpha': 0.1},0.46578835978835975,0.044620375609760184
+Naive Bayes (Multinomial),palabras (1-2 gramas),{'clf__alpha': 0.05},0.45669841269841266,0.04802230579835703
+Regresión logística,caracteres (2-5 gramas),{'clf__C': 10},0.6845912605912604,0.058006696665158425
+Regresión logística,caracteres (2-5 gramas),{'clf__C': 30},0.680042439042439,0.05967413437924086
+Regresión logística,caracteres (2-5 gramas),{'clf__C': 3},0.6793982683982683,0.06219006255413318
+Regresión logística,caracteres (2-5 gramas),{'clf__C': 100},0.6764181004181005,0.06111763334533503
+Regresión logística,palabras + caracteres,{'clf__C': 30},0.666912087912088,0.048161788356943395
+Regresión logística,caracteres (2-5 gramas),{'clf__C': 1},0.6666151996151997,0.04558895280155722
+Regresión logística,palabras + caracteres,{'clf__C': 100},0.6646681836681837,0.047641747412344414
+Regresión logística,palabras + caracteres,{'clf__C': 10},0.6645867835867835,0.04904820543774634
+Regresión logística,palabras + caracteres,{'clf__C': 3},0.6571236171236171,0.05438593617747402
+Regresión logística,palabras + caracteres,{'clf__C': 1},0.6537614237614238,0.057447152016587635
+Regresión logística,palabras (1-2 gramas),{'clf__C': 3},0.5725143375143376,0.042902599906184995
+Regresión logística,palabras (1-2 gramas),{'clf__C': 10},0.5704075554075554,0.037241559287007946
+Regresión logística,palabras (1-2 gramas),{'clf__C': 100},0.5693498723498723,0.04063214570557865
+Regresión logística,palabras (1-2 gramas),{'clf__C': 30},0.5686292966292965,0.03912686536390503
+Regresión logística,palabras (1-2 gramas),{'clf__C': 1},0.5637591297591297,0.03993073242878639

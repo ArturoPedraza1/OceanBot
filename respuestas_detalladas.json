@@ -1,0 +1,579 @@
+{
+  "caracteristicas_oceano": {
+    "variantes_generales": [
+      "El océano cubre cerca del 71 % de la superficie terrestre y contiene agua salada.",
+      "La salinidad media del océano es aproximadamente 35 gramos de sales por kilogramo de agua, aunque varía según la región.",
+      "Los océanos regulan el clima y albergan una enorme diversidad de vida."
+    ],
+    "subtemas": {
+      "definicion": {
+        "palabras_clave": [
+          "qué es un océano",
+          "mar y un océano"
+        ],
+        "respuesta": "Un océano es una enorme masa continua de agua salada. Los mares suelen ser partes de los océanos, a menudo parcialmente rodeadas de tierra."
+      },
+      "salinidad": {
+        "palabras_clave": [
+          "salada",
+          "sal del mar",
+          "salinidad",
+          "cantidad de sal"
+        ],
+        "respuesta": "El mar contiene sales disueltas, sobre todo cloruro de sodio, que llegan mediante la erosión de rocas y procesos geológicos. La salinidad promedio es cercana a 35 gramos por kilogramo, aunque varía."
+      },
+      "profundidad": {
+        "palabras_clave": [
+          "profundo",
+          "profundidad",
+          "fosa",
+          "lugar más profundo"
+        ],
+        "respuesta": "La profundidad media del océano es de aproximadamente 3,700 metros. Su punto más profundo conocido está en el abismo Challenger, en la fosa de las Marianas."
+      },
+      "extension": {
+        "palabras_clave": [
+          "porcentaje",
+          "cuántos océanos",
+          "más grande",
+          "menor extensión",
+          "cinco océanos"
+        ],
+        "respuesta": "Los océanos cubren cerca del 71 % de la superficie terrestre. Se reconocen cinco: Pacífico, Atlántico, Índico, Austral y Ártico; el Pacífico es el más extenso y el Ártico el menor."
+      },
+      "color_temperatura": {
+        "palabras_clave": [
+          "azul",
+          "temperatura",
+          "fría",
+          "caliente"
+        ],
+        "respuesta": "El mar suele verse azul porque el agua absorbe más las longitudes de onda rojizas; su aspecto también depende de la luz y las partículas. La temperatura cambia según latitud, estación y profundidad."
+      }
+    }
+  },
+  "zonas_oceanicas": {
+    "variantes_generales": [
+      "La zona epipelágica recibe luz solar y se extiende aproximadamente hasta 200 metros de profundidad.",
+      "La zona abisal suele situarse entre 4 000 y 6 000 metros, con oscuridad y gran presión.",
+      "La zona hadal corresponde principalmente a las fosas oceánicas más profundas."
+    ],
+    "subtemas": {
+      "epipelagica": {
+        "palabras_clave": [
+          "epipelágica",
+          "superficial",
+          "fótica",
+          "luz solar"
+        ],
+        "respuesta": "La zona epipelágica abarca aproximadamente los primeros 200 metros y recibe suficiente luz para permitir fotosíntesis en gran parte de ella."
+      },
+      "mesopelagica": {
+        "palabras_clave": [
+          "mesopelágica",
+          "penumbra"
+        ],
+        "respuesta": "La zona mesopelágica se extiende aproximadamente de 200 a 1,000 metros; llega poca luz y no suele haber suficiente para fotosíntesis."
+      },
+      "batipelagica": {
+        "palabras_clave": [
+          "batipelágica",
+          "batial"
+        ],
+        "respuesta": "La zona batipelágica se encuentra aproximadamente entre 1,000 y 4,000 metros; es oscura, fría y de alta presión."
+      },
+      "abisal": {
+        "palabras_clave": [
+          "abisal"
+        ],
+        "respuesta": "La zona abisal suele abarcar entre 4,000 y 6,000 metros de profundidad, con oscuridad permanente y presiones elevadas."
+      },
+      "hadal": {
+        "palabras_clave": [
+          "hadal",
+          "fosas oceánicas"
+        ],
+        "respuesta": "La zona hadal se encuentra por debajo de unos 6,000 metros, principalmente en fosas oceánicas."
+      },
+      "general": {
+        "palabras_clave": [
+          "zonas",
+          "divide",
+          "capas",
+          "clasifican",
+          "pisos"
+        ],
+        "respuesta": "Según la profundidad, el océano se divide en zonas epipelágica, mesopelágica, batipelágica, abisal y hadal."
+      }
+    }
+  },
+  "animales_marinos": {
+    "variantes_generales": [
+      "Los océanos albergan peces, moluscos, crustáceos, mamíferos y muchos otros grupos de animales.",
+      "Los delfines y las ballenas son mamíferos: respiran aire mediante pulmones.",
+      "Los pulpos son moluscos conocidos por su capacidad de camuflaje y aprendizaje."
+    ],
+    "subtemas": {
+      "mamiferos": {
+        "palabras_clave": [
+          "ballena",
+          "delfín",
+          "foca",
+          "leones marinos",
+          "mamíferos",
+          "respirar"
+        ],
+        "respuesta": "Ballenas, delfines, focas y leones marinos son mamíferos: respiran aire con pulmones y amamantan a sus crías."
+      },
+      "tiburones": {
+        "palabras_clave": [
+          "tiburón"
+        ],
+        "respuesta": "Los tiburones son peces cartilaginosos. Su dieta depende de la especie: algunos cazan peces y otros filtran plancton."
+      },
+      "pulpos": {
+        "palabras_clave": [
+          "pulpo",
+          "moluscos",
+          "tentáculos"
+        ],
+        "respuesta": "Los pulpos son moluscos cefalópodos con ocho brazos. Muchos pueden cambiar de color y textura para camuflarse."
+      },
+      "tortugas": {
+        "palabras_clave": [
+          "tortuga"
+        ],
+        "respuesta": "Las tortugas marinas son reptiles que respiran aire. Su alimentación varía según la especie y la etapa de vida."
+      },
+      "otros": {
+        "palabras_clave": [
+          "medusa",
+          "crustáceos",
+          "plancton",
+          "caballitos",
+          "caparazón",
+          "huevos",
+          "reproducen"
+        ],
+        "respuesta": "La fauna marina incluye peces, crustáceos, moluscos, medusas y muchos otros grupos; sus formas de alimentación y reproducción son diversas."
+      },
+      "general": {
+        "palabras_clave": [
+          "animales",
+          "fauna",
+          "grupos"
+        ],
+        "respuesta": "En el océano viven peces, mamíferos, reptiles, moluscos, crustáceos, cnidarios y otros animales muy diversos."
+      }
+    }
+  },
+  "ecosistemas_marinos": {
+    "variantes_generales": [
+      "Los arrecifes de coral ofrecen refugio y alimento a numerosas especies.",
+      "Los manglares son ecosistemas costeros que protegen las costas y sirven de criadero para animales.",
+      "Las praderas marinas ayudan a almacenar carbono y proporcionan hábitat a muchas especies."
+    ],
+    "subtemas": {
+      "arrecifes": {
+        "palabras_clave": [
+          "arrecife",
+          "coral",
+          "corales"
+        ],
+        "respuesta": "Los arrecifes de coral son ecosistemas formados por organismos coralinos que construyen estructuras calcáreas. Albergan gran biodiversidad y muchos corales mantienen simbiosis con algas microscópicas."
+      },
+      "manglares": {
+        "palabras_clave": [
+          "manglar"
+        ],
+        "respuesta": "Los manglares son bosques costeros tolerantes a la sal que sirven de refugio y criadero a numerosas especies y ayudan a proteger las costas."
+      },
+      "praderas": {
+        "palabras_clave": [
+          "pradera",
+          "pastos marinos"
+        ],
+        "respuesta": "Las praderas marinas están formadas por plantas con flores que viven sumergidas; proporcionan hábitat y almacenan carbono."
+      },
+      "otros": {
+        "palabras_clave": [
+          "estuario",
+          "algas gigantes",
+          "mar abierto",
+          "fuentes hidrotermales",
+          "intermareales",
+          "fondos marinos"
+        ],
+        "respuesta": "El océano incluye estuarios, bosques de algas, mar abierto, fondos profundos y ecosistemas de fuentes hidrotermales, cada uno con condiciones particulares."
+      },
+      "general": {
+        "palabras_clave": [
+          "ecosistema",
+          "hábitats",
+          "cadenas alimentarias"
+        ],
+        "respuesta": "Un ecosistema marino reúne organismos y su entorno físico, conectados mediante relaciones como la alimentación y el intercambio de nutrientes."
+      }
+    }
+  },
+  "mareas": {
+    "variantes_generales": [
+      "Las mareas son variaciones periódicas del nivel del mar causadas principalmente por la gravedad de la Luna y el Sol.",
+      "La marea alta es el momento en que el nivel del agua alcanza un máximo local.",
+      "Las mareas vivas suelen presentar mayor diferencia entre pleamar y bajamar."
+    ],
+    "subtemas": {
+      "causas": {
+        "palabras_clave": [
+          "luna",
+          "sol",
+          "gravedad",
+          "fuerza",
+          "por qué sube"
+        ],
+        "respuesta": "Las mareas se deben principalmente a las diferencias de atracción gravitatoria de la Luna y, en menor medida, del Sol sobre la Tierra."
+      },
+      "pleamar": {
+        "palabras_clave": [
+          "pleamar",
+          "marea alta"
+        ],
+        "respuesta": "La pleamar o marea alta es el máximo local del nivel del mar durante un ciclo de marea."
+      },
+      "bajamar": {
+        "palabras_clave": [
+          "bajamar",
+          "marea baja",
+          "reflujo"
+        ],
+        "respuesta": "La bajamar es el mínimo local del nivel del mar. Durante el reflujo, el nivel desciende hacia la bajamar."
+      },
+      "vivas_muertas": {
+        "palabras_clave": [
+          "vivas",
+          "muertas",
+          "fase lunar"
+        ],
+        "respuesta": "Las mareas vivas ocurren cerca de luna nueva y llena y suelen tener mayor amplitud; las muertas, cerca de los cuartos lunares, suelen tener menor amplitud."
+      },
+      "variacion": {
+        "palabras_clave": [
+          "horario",
+          "predice",
+          "rango",
+          "intensas",
+          "igual",
+          "cuántas"
+        ],
+        "respuesta": "La amplitud y el horario de las mareas dependen de la posición de los astros y de la forma de las costas y cuencas. Muchas costas presentan dos pleamares al día lunar, pero no todas."
+      },
+      "general": {
+        "palabras_clave": [
+          "mareas",
+          "olas",
+          "movimiento periódico"
+        ],
+        "respuesta": "Las mareas son cambios periódicos del nivel del mar; no son lo mismo que las olas, que suelen originarse por el viento."
+      }
+    }
+  },
+  "corrientes_marinas": {
+    "variantes_generales": [
+      "Las corrientes transportan agua y calor entre distintas regiones del océano.",
+      "Los vientos impulsan muchas corrientes superficiales, mientras que las diferencias de densidad influyen en las profundas.",
+      "Las surgencias elevan aguas frías ricas en nutrientes hacia la superficie."
+    ],
+    "subtemas": {
+      "superficiales": {
+        "palabras_clave": [
+          "viento",
+          "superficial"
+        ],
+        "respuesta": "Los vientos impulsan muchas corrientes superficiales; la rotación terrestre y la forma de los continentes influyen en su trayectoria."
+      },
+      "profundas": {
+        "palabras_clave": [
+          "profunda",
+          "termohalina",
+          "salinidad",
+          "temperatura",
+          "densidad"
+        ],
+        "respuesta": "Las diferencias de temperatura y salinidad modifican la densidad del agua y contribuyen a la circulación oceánica profunda."
+      },
+      "coriolis": {
+        "palabras_clave": [
+          "coriolis",
+          "rotación",
+          "giros"
+        ],
+        "respuesta": "El efecto Coriolis desvía el movimiento de grandes masas de agua por la rotación terrestre, contribuyendo a la formación de giros oceánicos."
+      },
+      "surgencias": {
+        "palabras_clave": [
+          "surgencia",
+          "agua fría",
+          "nutrientes"
+        ],
+        "respuesta": "La surgencia ocurre cuando asciende agua profunda, generalmente fría y rica en nutrientes, favoreciendo la productividad marina."
+      },
+      "clima": {
+        "palabras_clave": [
+          "golfo",
+          "clima",
+          "calor",
+          "cálidas y frías"
+        ],
+        "respuesta": "Las corrientes transportan calor y nutrientes. La corriente del Golfo es un ejemplo de corriente cálida que influye en el clima del Atlántico Norte."
+      },
+      "general": {
+        "palabras_clave": [
+          "corriente",
+          "mueve",
+          "dirección",
+          "distancias"
+        ],
+        "respuesta": "Una corriente marina es un movimiento relativamente persistente de agua impulsado por vientos, diferencias de densidad y otros factores."
+      }
+    }
+  },
+  "bioluminiscencia": {
+    "variantes_generales": [
+      "La bioluminiscencia es la producción de luz mediante reacciones químicas en organismos vivos.",
+      "Algunos animales marinos utilizan la bioluminiscencia para atraer presas o comunicarse.",
+      "En ciertos organismos, emitir luz puede servir para camuflarse o defenderse."
+    ],
+    "subtemas": {
+      "mecanismo": {
+        "palabras_clave": [
+          "producen luz",
+          "reacciones",
+          "químicas",
+          "calor",
+          "qué es"
+        ],
+        "respuesta": "La bioluminiscencia es luz producida por reacciones químicas en seres vivos; suele liberar muy poco calor comparada con una bombilla."
+      },
+      "organismos": {
+        "palabras_clave": [
+          "medusa",
+          "bacterias",
+          "calamares",
+          "playas",
+          "agua resplandezca",
+          "superficie"
+        ],
+        "respuesta": "Algunos dinoflagelados, bacterias, medusas y calamares producen luz. En ciertas playas, los destellos del agua se deben a microorganismos bioluminiscentes."
+      },
+      "funciones": {
+        "palabras_clave": [
+          "atraer",
+          "defenderse",
+          "comunican",
+          "camuflaje",
+          "contrailuminación",
+          "peces abisales"
+        ],
+        "respuesta": "La bioluminiscencia puede servir para atraer presas, comunicarse, defenderse o camuflarse mediante contrailuminación."
+      },
+      "fluorescencia": {
+        "palabras_clave": [
+          "fluorescencia"
+        ],
+        "respuesta": "La bioluminiscencia genera luz mediante una reacción química; la fluorescencia absorbe luz externa y la reemite a otra longitud de onda."
+      },
+      "general": {
+        "palabras_clave": [
+          "brillan",
+          "bioluminiscentes",
+          "todos"
+        ],
+        "respuesta": "No todos los animales de aguas profundas brillan, pero la bioluminiscencia es frecuente y cumple diversas funciones ecológicas."
+      }
+    }
+  },
+  "adaptaciones_marinas": {
+    "variantes_generales": [
+      "Los organismos marinos presentan adaptaciones para sobrevivir a la presión, temperatura y disponibilidad de luz.",
+      "Algunos peces de aguas profundas tienen cuerpos adaptados a presiones muy elevadas.",
+      "El camuflaje permite a especies como los pulpos ocultarse de depredadores y presas."
+    ],
+    "subtemas": {
+      "presion": {
+        "palabras_clave": [
+          "presión",
+          "profundas",
+          "abisales",
+          "fondo",
+          "cuerpos flexibles"
+        ],
+        "respuesta": "Los animales de aguas profundas presentan adaptaciones celulares y corporales que les permiten funcionar bajo presiones muy elevadas."
+      },
+      "frio": {
+        "palabras_clave": [
+          "frío",
+          "polares",
+          "grasa",
+          "congelarse",
+          "antárticos"
+        ],
+        "respuesta": "Algunos mamíferos marinos conservan calor mediante capas de grasa; ciertos peces antárticos producen proteínas anticongelantes."
+      },
+      "oscuridad": {
+        "palabras_clave": [
+          "sin luz",
+          "ojos pequeños",
+          "encuentran alimento",
+          "bocas grandes",
+          "escasez"
+        ],
+        "respuesta": "En zonas oscuras, algunos animales dependen de sentidos especializados, bioluminiscencia y estrategias para aprovechar alimento escaso."
+      },
+      "camuflaje": {
+        "palabras_clave": [
+          "camuflan",
+          "transparentes"
+        ],
+        "respuesta": "El camuflaje, los cambios de color y la transparencia ayudan a muchos animales marinos a evitar depredadores o acercarse a presas."
+      },
+      "otros": {
+        "palabras_clave": [
+          "sales",
+          "sal",
+          "ballenas",
+          "tiburones",
+          "hidrotermales"
+        ],
+        "respuesta": "Las adaptaciones varían: los peces regulan agua y sales, los mamíferos bucean almacenando oxígeno y algunas especies detectan señales eléctricas."
+      },
+      "general": {
+        "palabras_clave": [
+          "adaptaciones",
+          "sobreviven",
+          "estrategias"
+        ],
+        "respuesta": "Los organismos marinos han desarrollado adaptaciones para tolerar salinidad, presión, frío, falta de luz y disponibilidad variable de alimento."
+      }
+    }
+  },
+  "contaminacion_marina": {
+    "variantes_generales": [
+      "Los plásticos pueden fragmentarse en microplásticos y afectar a organismos marinos.",
+      "Los derrames de petróleo dañan hábitats y pueden perjudicar aves, peces y mamíferos.",
+      "El exceso de nutrientes que llega al mar puede favorecer floraciones de algas y reducir el oxígeno."
+    ],
+    "subtemas": {
+      "plasticos": {
+        "palabras_clave": [
+          "plástico",
+          "microplásticos",
+          "basura",
+          "residuos",
+          "redes"
+        ],
+        "respuesta": "Los residuos plásticos pueden enredar animales o ser ingeridos; con el tiempo, algunos se fragmentan en microplásticos."
+      },
+      "petroleo": {
+        "palabras_clave": [
+          "petróleo",
+          "derrame"
+        ],
+        "respuesta": "Los derrames de petróleo pueden intoxicar organismos, afectar sus superficies corporales y dañar hábitats costeros y marinos."
+      },
+      "nutrientes": {
+        "palabras_clave": [
+          "eutrofización",
+          "fertilizantes",
+          "zonas muertas",
+          "aguas residuales"
+        ],
+        "respuesta": "El exceso de nutrientes favorece proliferaciones de algas; su descomposición puede consumir oxígeno y generar zonas hipóxicas."
+      },
+      "ruido": {
+        "palabras_clave": [
+          "acústica",
+          "ballenas"
+        ],
+        "respuesta": "El ruido de barcos y otras actividades puede dificultar la comunicación y orientación de algunos mamíferos marinos."
+      },
+      "quimicos": {
+        "palabras_clave": [
+          "químicas",
+          "metales pesados",
+          "seres humanos"
+        ],
+        "respuesta": "Algunos contaminantes químicos pueden acumularse en organismos y cadenas alimentarias, con riesgos ecológicos y para la salud."
+      },
+      "general": {
+        "palabras_clave": [
+          "contaminación",
+          "fuentes"
+        ],
+        "respuesta": "La contaminación marina incluye plásticos, hidrocarburos, sustancias químicas, aguas residuales y ruido procedentes de diversas actividades humanas."
+      }
+    }
+  },
+  "conservacion_marina": {
+    "variantes_generales": [
+      "Las áreas marinas protegidas ayudan a conservar hábitats y especies cuando se gestionan adecuadamente.",
+      "Reducir los residuos plásticos y evitar que lleguen a ríos y costas ayuda a proteger el océano.",
+      "La pesca sostenible busca conservar poblaciones de peces y reducir daños a los ecosistemas."
+    ],
+    "subtemas": {
+      "plasticos": {
+        "palabras_clave": [
+          "plásticos",
+          "basura",
+          "playas",
+          "limpiezas",
+          "hábitos"
+        ],
+        "respuesta": "Reducir residuos, reutilizar materiales y disponer correctamente de la basura ayuda a impedir que llegue al mar."
+      },
+      "areas": {
+        "palabras_clave": [
+          "área marina protegida",
+          "políticas",
+          "biodiversidad"
+        ],
+        "respuesta": "Las áreas marinas protegidas, cuando están bien diseñadas y gestionadas, pueden conservar especies y hábitats."
+      },
+      "pesca": {
+        "palabras_clave": [
+          "pesca",
+          "vedas",
+          "pescado",
+          "consumir"
+        ],
+        "respuesta": "La pesca responsable considera temporadas de veda, tallas mínimas y métodos que reduzcan capturas accidentales."
+      },
+      "restauracion": {
+        "palabras_clave": [
+          "restaurar",
+          "recuperar",
+          "arrecife",
+          "manglar",
+          "praderas"
+        ],
+        "respuesta": "La restauración de arrecifes, manglares y praderas marinas busca recuperar hábitats, pero debe acompañarse de la reducción de las amenazas."
+      },
+      "especies": {
+        "palabras_clave": [
+          "tortugas",
+          "ballenas"
+        ],
+        "respuesta": "Proteger rutas migratorias, reducir capturas accidentales y conservar zonas de reproducción beneficia a tortugas y ballenas."
+      },
+      "general": {
+        "palabras_clave": [
+          "proteger",
+          "cuidar",
+          "conservación",
+          "escuelas",
+          "organizaciones"
+        ],
+        "respuesta": "Cuidar el océano requiere reducir contaminación, proteger hábitats, apoyar pesca sostenible y participar en educación ambiental."
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "etiqueta": "caracteristicas_oceano",
+    "temas": [
+      "la salinidad del agua de mar",
+      "por qué el océano es salado",
+      "la profundidad media del océano",
+      "cuánta superficie terrestre cubren los océanos",
+      "la diferencia entre mar y océano"
+    ],
+    "descripcion": "caracteristicas oceano"
+  },
+  {
+    "etiqueta": "zonas_oceanicas",
+    "temas": [
+      "la zona epipelágica",
+      "la zona mesopelágica",
+      "la zona batipelágica",
+      "la zona abisal",
+      "la zona hadal"
+    ],
+    "descripcion": "zonas oceanicas"
+  },
+  {
+    "etiqueta": "animales_marinos",
+    "temas": [
+      "los mamíferos marinos",
+      "los tiburones",
+      "las medusas",
+      "los pulpos",
+      "las tortugas marinas"
+    ],
+    "descripcion": "animales marinos"
+  },
+  {
+    "etiqueta": "ecosistemas_marinos",
+    "temas": [
+      "los arrecifes de coral",
+      "los manglares",
+      "las praderas de pastos marinos",
+      "los bosques de algas",
+      "los ecosistemas de mar profundo"
+    ],
+    "descripcion": "ecosistemas marinos"
+  },
+  {
+    "etiqueta": "mareas",
+    "temas": [
+      "la marea alta",
+      "la marea baja",
+      "las mareas vivas",
+      "las mareas muertas",
+      "la influencia de la Luna en las mareas"
+    ],
+    "descripcion": "mareas"
+  },
+  {
+    "etiqueta": "corrientes_marinas",
+    "temas": [
+      "las corrientes superficiales",
+      "las corrientes profundas",
+      "la corriente del Golfo",
+      "las surgencias oceánicas",
+      "la circulación termohalina"
+    ],
+    "descripcion": "corrientes marinas"
+  },
+  {
+    "etiqueta": "bioluminiscencia",
+    "temas": [
+      "la luz de las medusas bioluminiscentes",
+      "la bioluminiscencia del plancton",
+      "la luz de algunos peces abisales",
+      "la función defensiva de la bioluminiscencia",
+      "la reacción química que produce bioluminiscencia"
+    ],
+    "descripcion": "bioluminiscencia"
+  },
+  {
+    "etiqueta": "adaptaciones_marinas",
+    "temas": [
+      "la resistencia a la presión en peces profundos",
+      "el camuflaje de los pulpos",
+      "la osmorregulación de los peces",
+      "las adaptaciones al frío de animales polares",
+      "la ecolocalización de los delfines"
+    ],
+    "descripcion": "adaptaciones marinas"
+  },
+  {
+    "etiqueta": "contaminacion_marina",
+    "temas": [
+      "los microplásticos en el océano",
+      "los derrames de petróleo",
+      "la contaminación acústica submarina",
+      "los fertilizantes que llegan al mar",
+      "las redes de pesca abandonadas"
+    ],
+    "descripcion": "contaminacion marina"
+  },
+  {
+    "etiqueta": "conservacion_marina",
+    "temas": [
+      "las áreas marinas protegidas",
+      "la pesca sostenible",
+      "la restauración de arrecifes",
+      "la reducción de plásticos de un solo uso",
+      "la protección de tortugas marinas"
+    ],
+    "descripcion": "conservacion marina"
+  }
+]
